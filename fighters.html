@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101014" />
+    <meta
+      name="description"
+      content="Chọn chiến binh cho Neon Clash - võ sĩ 3D lấy cảm hứng từ võ thuật và giang hồ."
+    />
+    <title>Chọn chiến binh — Neon Clash</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="fighters.css" />
+    <script type="module" src="/src/fighters.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="select-header">
+        <a class="brand" href="index.html" aria-label="Quay lại Neon Clash">
+          <span class="brand-mark">N<span>×</span></span>
+          <span class="brand-name">NEON<span>CLASH</span></span>
+        </a>
+        <div class="header-title"><span>ĐẤU TRƯỜNG /</span> CHỌN CHIẾN BINH</div>
+        <a class="back-link" href="index.html"><span>←</span> VỀ SẢNH CHỜ</a>
+      </header>
+
+      <main class="select-main">
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow"><span class="heading-line"></span> GIẢI ĐẤU TÂN VÕ LÂM</div>
+            <h1>CHỌN <span>CHIẾN BINH</span></h1>
+            <p>Mỗi môn phái có một con đường. Hãy chọn lối đánh của bạn.</p>
+          </div>
+          <div class="roster-count"><strong>06</strong><span>CHIẾN BINH<br />SẴN SÀNG</span></div>
+        </section>
+
+        <section class="select-layout" aria-label="Chọn nhân vật">
+          <aside class="roster-panel">
+            <div class="panel-label"><span>ĐỘI HÌNH</span><span>01 — 06</span></div>
+            <div class="fighter-list" id="fighter-list" role="group" aria-label="Danh sách chiến binh">
+              <button class="fighter-option active" type="button" data-fighter="0" aria-pressed="true">
+                <span class="option-mark mark-red">01</span><span class="option-copy"><strong>MINH KHA</strong><small>THIẾT SƠN MÔN</small></span><span class="option-arrow">↗</span>
+              </button>
+              <button class="fighter-option" type="button" data-fighter="1" aria-pressed="false">
+                <span class="option-mark mark-teal">02</span><span class="option-copy"><strong>AN NHIÊN</strong><small>THANH ẢNH ĐƯỜNG</small></span><span class="option-arrow">↗</span>
+              </button>
+              <button class="fighter-option" type="button" data-fighter="2" aria-pressed="false">
+                <span class="option-mark mark-orange">03</span><span class="option-copy"><strong>HỎA SƠN</strong><small>XÍCH VIÊM BANG</small></span><span class="option-arrow">↗</span>
+              </button>
+              <button class="fighter-option" type="button" data-fighter="3" aria-pressed="false">
+                <span class="option-mark mark-violet">04</span><span class="option-copy"><strong>BẠCH LĂNG</strong><small>BÁT ẢNH MÔN</small></span><span class="option-arrow">↗</span>
+              </button>
+              <button class="fighter-option" type="button" data-fighter="4" aria-pressed="false">
+                <span class="option-mark mark-sand">05</span><span class="option-copy"><strong>THẠCH VŨ</strong><small>THIẾT SƠN TIÊU CỤC</small></span><span class="option-arrow">↗</span>
+              </button>
+              <button class="fighter-option" type="button" data-fighter="5" aria-pressed="false">
+                <span class="option-mark mark-blue">06</span><span class="option-copy"><strong>VÂN TƯỚC</strong><small>PHI VŨ CÁC</small></span><span class="option-arrow">↗</span>
+              </button>
+            </div>
+            <div class="roster-foot"><span class="online-pip"></span> 1,284 VÕ SĨ ĐANG Ở ĐẤU TRƯỜNG</div>
+          </aside>
+
+          <section class="model-panel" aria-label="Xem trước mô hình 3D">
+            <div class="model-topline"><span><i></i> XEM TRƯỚC CHIẾN BINH</span><span class="drag-hint">KÉO ĐỂ XOAY <b>⤺</b></span></div>
+            <div class="scene-container" id="scene-container">
+              <div class="scene-error" id="scene-error" role="alert"></div>
+              <div class="scene-corner scene-corner-tl"></div>
+              <div class="scene-corner scene-corner-br"></div>
+              <div class="scene-axis">3D <span>PREVIEW</span></div>
+            </div>
+            <div class="model-caption"><span class="caption-line"></span><span id="model-caption">THIẾT SƠN MÔN / ĐẤU SĨ TIÊN PHONG</span></div>
+          </section>
+
+          <aside class="details-panel" aria-live="polite">
+            <div class="detail-kicker" id="fighter-archetype">TẤN CÔNG CÂN BẰNG</div>
+            <h2 id="fighter-name">MINH KHA</h2>
+            <div class="fighter-title" id="fighter-title">KẺ MỞ ĐƯỜNG</div>
+            <p class="fighter-description" id="fighter-description">Đệ tử Thiết Sơn Môn, lấy tán thủ làm nền tảng. Minh Kha luôn chủ động áp sát và tìm sơ hở bằng những đòn đánh dứt khoát.</p>
+
+            <div class="signature">
+              <span class="signature-icon">✦</span>
+              <div><small>TUYỆT KỸ</small><strong id="fighter-special">PHÁ SƠN CƯỚC</strong><p id="fighter-special-description">Lao tới tung cú đá quét phá thế phòng thủ.</p></div>
+            </div>
+
+            <div class="stats-heading"><span>CHỈ SỐ CHIẾN ĐẤU</span><span>01 / 06</span></div>
+            <div class="stat-row"><span>SỨC MẠNH</span><div class="stat-track"><i id="stat-power" style="--value: 72%"></i></div><b id="stat-power-value">72</b></div>
+            <div class="stat-row"><span>TỐC ĐỘ</span><div class="stat-track"><i id="stat-speed" style="--value: 68%"></i></div><b id="stat-speed-value">68</b></div>
+            <div class="stat-row"><span>TẦM ĐÁNH</span><div class="stat-track"><i id="stat-range" style="--value: 56%"></i></div><b id="stat-range-value">56</b></div>
+
+            <button class="choose-button" id="choose-fighter" type="button"><span>CHỌN MINH KHA</span><b>↗</b></button>
+            <div class="selection-note" id="selection-note">LỰA CHỌN ĐƯỢC LƯU TRÊN THIẾT BỊ NÀY</div>
+          </aside>
+        </section>
+
+        <footer class="select-footer"><span>NEON CLASH <i>—</i> FIGHTERS NEVER FADE.</span><span>WASD / ← → ĐỂ CHỌN <b>•</b> KÉO MÔ HÌNH ĐỂ XOAY</span></footer>
+      </main>
+    </div>
+  </body>
+</html>
